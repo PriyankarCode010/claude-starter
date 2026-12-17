@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Reminder: follow the Operating Protocol in CLAUDE.md. Update Plan checkboxes, Changelog and Current State after every change.'"
+          }
+        ]
+      }
+    ]
+  }
+}
